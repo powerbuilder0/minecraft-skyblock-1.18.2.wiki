@@ -28,3 +28,18 @@ IIRC these are usually in a 2:1 ratio that generate a rectangle and sample in sq
 
 # xz_factor y_factor
 after sample are taken from the settings above this is what shrink or stretches the terrain that produce mountains or plains and voids
+
+# bottom_slide target size offset and top_slide target size offset
+the 8 most important settings that effect terrain generated.
+
+bottom_slide target size offset cuts off and shapes the bottom of land generated
+top_slide target size offset cuts off and shapes the top of land generated
+
+# target 
+either smooths by adding (pasting) or removing (cutting) terrain, positive adds negative removes, bigger positive or negative numbers add or remove more or less.
+
+# size 
+is the sample size taken and effected
+
+# offset 
+lifts or lowers the area that target and size effect, so you can effect within the area or outside of the area
