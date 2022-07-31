@@ -1,5 +1,6 @@
 example code
-```{
+```
+{
   "sea_level": 32,
   "disable_mob_generation": false,
   "aquifers_enabled": false,
@@ -40,7 +41,8 @@ example code
       "factor": 0,
       "jaggedness": 1
     }
-  },```
+  },
+```
 
 # sea_level 
 effects the height water generates when aquifers_enabled is true or false, water generates from Y 0 to the specified height
