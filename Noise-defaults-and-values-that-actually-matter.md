@@ -1,14 +1,16 @@
-# sea level
+# sea_level
 default 64 in overworld, 32? in the nether, 0 in the end, 0 in OG skyblock, min 0, max should be 256 if i'm not mistaken
 
-# "disable_mob_generation": false, "aquifers_enabled": false, "ore_veins_enabled": false,
+# disable_mob_generation aquifers_enabled ore_veins_enabled
+```
 "disable_mob_generation": false, 
 "aquifers_enabled": false, 
 "ore_veins_enabled": false,
+```
 
-from my 0 knowledge these are usually false to the best of my knowledge
+from my 0 knowledge these are usually ```false``` to the best of my knowledge
 
-# "legacy_random_source": true,
+# legacy_random_source
 to the best of my knowledge the legacy part refers to old end island generation, its got my baffled what it is not when it is not legacy generation and what the difference between old and new.
 
 this makes a very drastic difference between how island masses look and feel and i'd have to recommend to use ```legacy_random_source": true``` when ever possible
