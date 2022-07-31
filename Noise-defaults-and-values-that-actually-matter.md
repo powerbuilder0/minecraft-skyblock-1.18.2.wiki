@@ -25,4 +25,4 @@ and height is 256 for overworld, nether and 128 in the end
 IIRC these are usually in a 2:1 ratio that generate a rectangle and sample in square
 
 # xz_factor y_factor
-after sample are taken from the setting above this is what shrink or stretches the terrain that produce mountains or plains and voids
+after sample are taken from the settings above this is what shrink or stretches the terrain that produce mountains or plains and voids
